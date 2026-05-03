@@ -1,11 +1,12 @@
 'use client'
 
 export default function About() {
-  const skills = [
-    'Laravel', 'PHP', 'React', 'Next.js',
-    'JavaScript', 'MySQL', 'Tailwind CSS',
-    'Alpine.js', 'Git', 'REST APIs',
-  ]
+  const skills = {
+    Frontend: ['React', 'Next.js', 'Alpine.js', 'JavaScript', 'Tailwind CSS', 'Bootstrap'],
+    Backend: ['Laravel', 'PHP', 'Node.js', 'REST APIs'],
+    Database: ['MySQL', 'SQLite'],
+    Tools: ['Git', 'GitHub', 'Vercel', 'Railway', 'Vite', 'Power BI'],
+  }
 
   return (
     <section id="about" style={{
@@ -46,50 +47,49 @@ export default function About() {
             marginBottom: '1.5rem',
             fontSize: '1rem',
           }}>
-            Hi! I&apos;m Lasata, a web developer based in Nepal. I love
-            turning ideas into clean, functional web applications that
-            people actually enjoy using.
+            I&apos;m an IT student focused on building full-stack web applications with clean UI and real-world functionality. I enjoy creating user-friendly digital experiences and solving practical problems through code.
           </p>
           <p style={{
             color: '#B3B7BA',
             lineHeight: '1.9',
             fontSize: '1rem',
           }}>
-            I recently built StudBud — a smart study planner app — and
-            I&apos;m always looking to learn new frameworks and grow
-            as a developer. Currently seeking internship opportunities
-            to kickstart my career!!
+            I&apos;ve built and deployed full-stack projects using Laravel and Next.js, and I&apos;m always exploring new frameworks and tools. Currently seeking internship opportunities where I can contribute, learn, and grow as a developer.
           </p>
         </div>
 
-        <div>
-          <p style={{
-            color: '#6C6D74',
-            fontSize: '0.85rem',
-            letterSpacing: '0.1em',
-            textTransform: 'uppercase',
-            marginBottom: '1.2rem',
-          }}>
-            Technologies
-          </p>
-          <div style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: '0.6rem',
-          }}>
-            {skills.map((skill) => (
-              <span key={skill} style={{
-                padding: '0.4rem 1rem',
-                border: '1px solid #2e3840',
-                color: '#B3B7BA',
-                fontSize: '0.85rem',
-                letterSpacing: '0.05em',
-                backgroundColor: '#262E36',
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+          {Object.entries(skills).map(([category, items]) => (
+            <div key={category}>
+              <p style={{
+                color: '#6C6D74',
+                fontSize: '0.8rem',
+                letterSpacing: '0.1em',
+                textTransform: 'uppercase',
+                marginBottom: '0.7rem',
               }}>
-                {skill}
-              </span>
-            ))}
-          </div>
+                {category}
+              </p>
+              <div style={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: '0.5rem',
+              }}>
+                {items.map((skill) => (
+                  <span key={skill} style={{
+                    padding: '0.3rem 0.8rem',
+                    border: '1px solid #2e3840',
+                    color: '#B3B7BA',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.03em',
+                    backgroundColor: '#262E36',
+                  }}>
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

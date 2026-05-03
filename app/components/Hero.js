@@ -48,8 +48,7 @@ export default function Hero() {
             marginBottom: '3rem',
             lineHeight: '1.8',
           }}>
-            A passionate web developer who loves building clean,
-            functional, and beautiful digital experiences.
+            I’m an IT student focused on building full-stack web applications with clean UI and real-world functionality. I enjoy creating user-friendly digital experiences and solving practical problems through code.
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
